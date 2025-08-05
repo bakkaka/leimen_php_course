@@ -1,0 +1,8 @@
+<?php
+$age = 17;
+if ($age >= 18) {
+    echo "Majeur";
+} else {
+    echo "Mineur";
+}
+?>
